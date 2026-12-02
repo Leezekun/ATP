@@ -1,0 +1,23 @@
+# --- core: probing, evaluation, and the same-backbone prompting/SFT baselines ---
+torch==2.5.1
+transformers==5.8.1
+peft==0.19.1
+accelerate==1.13.0
+scikit-learn==1.8.0
+numpy==1.26.4
+scipy==1.17.1
+pandas==3.0.3
+matplotlib==3.10.9
+openai==2.36.0
+datasets==4.8.5
+
+# transformers runtime deps
+tokenizers==0.22.2
+safetensors==0.7.0
+sentencepiece==0.2.1
+huggingface-hub==1.15.0
+tqdm==4.67.3
+
+# --- GRPO baseline only (src/grpo/); not needed for ATP or any other result ---
+# Installed separately by src/grpo/build_verl_env.sh (verl v0.8.0 + vllm).
+# vllm==0.6.6.post1

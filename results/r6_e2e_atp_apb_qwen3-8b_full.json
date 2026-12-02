@@ -1,0 +1,27 @@
+{
+  "bb": "qwen3-8b",
+  "method": "(4) end-to-end ATP on APB (LoRA + bidir GRU ternary)",
+  "read_layer": 24,
+  "epochs": 6,
+  "lr": 0.0002,
+  "accum": 4,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "test_stepacc_mean": 82.68,
+  "test_stepacc_std": 0.54,
+  "test_stepacc_seeds": [
+    82.65,
+    83.36,
+    82.03
+  ],
+  "test_exact_mean": 42.52,
+  "test_firsterr_mean": 64.74,
+  "val_best_seeds": [
+    83.68,
+    83.16,
+    83.42
+  ]
+}

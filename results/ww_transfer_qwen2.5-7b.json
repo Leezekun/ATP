@@ -1,0 +1,35 @@
+{
+  "qwen2.5-7b": {
+    "n": 166,
+    "layer": 25,
+    "renderer": "observer",
+    "first-B": {
+      "exact_localization": [
+        0.0,
+        0.0
+      ],
+      "detection_recall": [
+        2.81,
+        1.58
+      ],
+      "exact_f1": [
+        0.0,
+        0.0
+      ]
+    },
+    "argmax": {
+      "exact_localization": [
+        13.45,
+        0.29
+      ],
+      "detection_recall": [
+        100.0,
+        0.0
+      ],
+      "exact_f1": [
+        13.45,
+        0.29
+      ]
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "test_n": 300,
+  "matched8b_n": 294,
+  "on_matched8b": {
+    "prompting/qwen3-0.6b": {
+      "StepAcc": 2.9,
+      "FirstErrAcc": 32.65,
+      "step_exact": 0.34,
+      "n": 294,
+      "missing_or_failed": 242
+    },
+    "prompting/qwen3-1.7b": {
+      "StepAcc": 46.99,
+      "FirstErrAcc": 32.09,
+      "step_exact": 12.5,
+      "n": 296,
+      "missing_or_failed": 13
+    },
+    "sfttraj/qwen3-0.6b": {
+      "StepAcc": 66.84,
+      "FirstErrAcc": 48.64,
+      "step_exact": 35.71,
+      "n": 294,
+      "missing_or_failed": 2
+    },
+    "sfttraj/qwen3-1.7b": {
+      "StepAcc": 67.46,
+      "FirstErrAcc": 45.58,
+      "step_exact": 34.01,
+      "n": 294,
+      "missing_or_failed": 2
+    }
+  },
+  "on_own294": {
+    "prompting/qwen3-0.6b": {
+      "StepAcc": 2.97,
+      "FirstErrAcc": 32.65,
+      "step_exact": 0.34,
+      "n": 294,
+      "missing_or_failed": 242
+    },
+    "prompting/qwen3-1.7b": {
+      "StepAcc": 48.11,
+      "FirstErrAcc": 32.09,
+      "step_exact": 12.5,
+      "n": 296,
+      "missing_or_failed": 13
+    },
+    "sfttraj/qwen3-0.6b": {
+      "StepAcc": 68.44,
+      "FirstErrAcc": 48.64,
+      "step_exact": 35.71,
+      "n": 294,
+      "missing_or_failed": 1
+    },
+    "sfttraj/qwen3-1.7b": {
+      "StepAcc": 69.09,
+      "FirstErrAcc": 45.58,
+      "step_exact": 34.01,
+      "n": 294,
+      "missing_or_failed": 2
+    }
+  }
+}

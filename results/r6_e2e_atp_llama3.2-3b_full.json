@@ -1,0 +1,52 @@
+{
+  "bb": "llama3.2-3b",
+  "method": "(4) end-to-end ATP (LoRA backbone + GRU head, joint BIO)",
+  "read_layer": 14,
+  "head_lr": 0.001,
+  "b_weight": 4.0,
+  "epochs": 6,
+  "lr": 0.0002,
+  "accum": 4,
+  "max_len": 8192,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "test_f1_mean": 78.71,
+  "test_f1_std": 0.68,
+  "test_f1_seeds": [
+    78.57,
+    77.96,
+    79.61
+  ],
+  "test_far_mean": 3.55,
+  "test_precision_mean": 83.01,
+  "test_precision_seeds": [
+    83.45,
+    81.33,
+    84.25
+  ],
+  "test_recall_mean": 74.85,
+  "test_recall_seeds": [
+    74.23,
+    74.85,
+    75.46
+  ],
+  "test_ass_mean": 0.37,
+  "test_ass_seeds": [
+    0.2624113475177305,
+    0.4642857142857143,
+    0.38028169014084506
+  ],
+  "val_best_seeds": [
+    77.53,
+    77.81,
+    79.08
+  ],
+  "ref": {
+    "(1)_base_atp": 71.78,
+    "(2)_sft_gen": 83.97,
+    "(3)_probe_on_sftd": 76.39
+  }
+}

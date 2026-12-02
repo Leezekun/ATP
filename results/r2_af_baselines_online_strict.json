@@ -1,0 +1,209 @@
+{
+ "metric": "AF STRICT (af_metrics_official, AF-reference-aligned); FAR/StepAcc in %. ONLINE SFT baselines = results/phase2 (official AF harness, current_step=k, halt-on-first-alarm), per backbone.",
+ "methods": {
+  "prompt_online_llama32-3b_af": {
+   "n_seeds": 1,
+   "n": 332,
+   "exact_f1_mean": 18.5,
+   "exact_f1_std": 0.0,
+   "precision": 17.49,
+   "recall": 19.63,
+   "far": 52.66,
+   "ass": 2.9,
+   "step_acc": 33.73,
+   "per_seed": {
+    "single": {
+     "n": 332,
+     "exact_f1": 18.5,
+     "precision": 17.49,
+     "recall": 19.63,
+     "far": 52.66,
+     "ass": 2.9,
+     "step_acc": 33.73
+    }
+   }
+  },
+  "prompt_online_qwen25-7b_af": {
+   "n_seeds": 1,
+   "n": 332,
+   "exact_f1_mean": 32.78,
+   "exact_f1_std": 0.0,
+   "precision": 29.95,
+   "recall": 36.2,
+   "far": 49.11,
+   "ass": 2.66,
+   "step_acc": 43.67,
+   "per_seed": {
+    "single": {
+     "n": 332,
+     "exact_f1": 32.78,
+     "precision": 29.95,
+     "recall": 36.2,
+     "far": 49.11,
+     "ass": 2.66,
+     "step_acc": 43.67
+    }
+   }
+  },
+  "prompt_online_qwen3-8b_af": {
+   "n_seeds": 1,
+   "n": 332,
+   "exact_f1_mean": 37.88,
+   "exact_f1_std": 0.0,
+   "precision": 34.69,
+   "recall": 41.72,
+   "far": 42.6,
+   "ass": 1.8,
+   "step_acc": 49.7,
+   "per_seed": {
+    "single": {
+     "n": 332,
+     "exact_f1": 37.88,
+     "precision": 34.69,
+     "recall": 41.72,
+     "far": 42.6,
+     "ass": 1.8,
+     "step_acc": 49.7
+    }
+   }
+  },
+  "sftprefix_online_qwen3-8b_af": {
+   "n_seeds": 1,
+   "n": 332,
+   "exact_f1_mean": 85.44,
+   "exact_f1_std": 0.0,
+   "precision": 88.24,
+   "recall": 82.82,
+   "far": 1.18,
+   "ass": 0.2,
+   "step_acc": 90.96,
+   "source": "results/phase2/sftprefix_qwen3-8b_online (AF-harness online)",
+   "per_seed": {
+    "single": {
+     "n": 332,
+     "exact_f1": 85.44,
+     "precision": 88.24,
+     "recall": 82.82,
+     "far": 1.18,
+     "ass": 0.2,
+     "step_acc": 90.96
+    }
+   }
+  },
+  "sftprefix_online_qwen25-7b_af": {
+   "n_seeds": 1,
+   "n": 332,
+   "exact_f1_mean": 80.5,
+   "exact_f1_std": 0.0,
+   "precision": 82.58,
+   "recall": 78.53,
+   "far": 2.37,
+   "ass": 0.4,
+   "step_acc": 88.25,
+   "source": "results/phase2/sftprefix_qwen25-7b_online (AF-harness online, recipe-matched to SFT-traj)",
+   "per_seed": {
+    "single": {
+     "n": 332,
+     "exact_f1": 80.5,
+     "precision": 82.58,
+     "recall": 78.53,
+     "far": 2.37,
+     "ass": 0.4,
+     "step_acc": 88.25
+    }
+   }
+  },
+  "sftprefix_online_llama32-3b_af": {
+   "n_seeds": 1,
+   "n": 332,
+   "exact_f1_mean": 81.65,
+   "exact_f1_std": 0.0,
+   "precision": 84.31,
+   "recall": 79.14,
+   "far": 3.55,
+   "ass": 0.38,
+   "step_acc": 87.95,
+   "source": "results/phase2/sftprefix_llama32-3b_online (AF-harness online, recipe-matched to SFT-traj)",
+   "per_seed": {
+    "single": {
+     "n": 332,
+     "exact_f1": 81.65,
+     "precision": 84.31,
+     "recall": 79.14,
+     "far": 3.55,
+     "ass": 0.38,
+     "step_acc": 87.95
+    }
+   }
+  },
+  "sfttraj_online_qwen3-8b_af": {
+   "n_seeds": 1,
+   "n": 332,
+   "exact_f1_mean": 21.25,
+   "exact_f1_std": 0.0,
+   "precision": 16.09,
+   "recall": 31.29,
+   "far": 91.72,
+   "ass": 3.14,
+   "step_acc": 19.58,
+   "source": "results/phase2/sfttraj_qwen3-8b_online (AF-harness online, recipe-matched to SFT-traj)",
+   "per_seed": {
+    "single": {
+     "n": 332,
+     "exact_f1": 21.25,
+     "precision": 16.09,
+     "recall": 31.29,
+     "far": 91.72,
+     "ass": 3.14,
+     "step_acc": 19.58
+    }
+   }
+  },
+  "sfttraj_online_qwen25-7b_af": {
+   "n_seeds": 1,
+   "n": 332,
+   "exact_f1_mean": 5.47,
+   "exact_f1_std": 0.0,
+   "precision": 4.17,
+   "recall": 7.98,
+   "far": 88.17,
+   "ass": 4.42,
+   "step_acc": 9.94,
+   "source": "results/phase2/sfttraj_qwen25-7b_online (AF-harness online, recipe-matched to SFT-traj)",
+   "per_seed": {
+    "single": {
+     "n": 332,
+     "exact_f1": 5.47,
+     "precision": 4.17,
+     "recall": 7.98,
+     "far": 88.17,
+     "ass": 4.42,
+     "step_acc": 9.94
+    }
+   }
+  },
+  "sfttraj_online_llama32-3b_af": {
+   "n_seeds": 1,
+   "n": 332,
+   "exact_f1_mean": 2.9,
+   "exact_f1_std": 0.0,
+   "precision": 2.19,
+   "recall": 4.29,
+   "far": 92.9,
+   "ass": 4.83,
+   "step_acc": 5.72,
+   "source": "results/phase2/sfttraj_llama32-3b_online (AF-harness online, recipe-matched to SFT-traj)",
+   "per_seed": {
+    "single": {
+     "n": 332,
+     "exact_f1": 2.9,
+     "precision": 2.19,
+     "recall": 4.29,
+     "far": 92.9,
+     "ass": 4.83,
+     "step_acc": 5.72
+    }
+   }
+  }
+ }
+}

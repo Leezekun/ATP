@@ -1,0 +1,170 @@
+{
+  "1": {
+    "test_mean": 2.02,
+    "test_std": 1.13,
+    "val_mean": 2.81,
+    "sec": 113
+  },
+  "2": {
+    "test_mean": 7.85,
+    "test_std": 1.06,
+    "val_mean": 7.43,
+    "sec": 118
+  },
+  "3": {
+    "test_mean": 14.43,
+    "test_std": 1.68,
+    "val_mean": 13.48,
+    "sec": 120
+  },
+  "4": {
+    "test_mean": 30.66,
+    "test_std": 2.28,
+    "val_mean": 27.74,
+    "sec": 117
+  },
+  "5": {
+    "test_mean": 47.19,
+    "test_std": 0.9,
+    "val_mean": 45.2,
+    "sec": 115
+  },
+  "6": {
+    "test_mean": 49.92,
+    "test_std": 1.02,
+    "val_mean": 47.32,
+    "sec": 128
+  },
+  "7": {
+    "test_mean": 51.17,
+    "test_std": 0.84,
+    "val_mean": 51.33,
+    "sec": 123
+  },
+  "8": {
+    "test_mean": 53.85,
+    "test_std": 0.46,
+    "val_mean": 54.43,
+    "sec": 118
+  },
+  "9": {
+    "test_mean": 59.8,
+    "test_std": 1.33,
+    "val_mean": 56.98,
+    "sec": 117
+  },
+  "10": {
+    "test_mean": 61.12,
+    "test_std": 0.46,
+    "val_mean": 57.25,
+    "sec": 119
+  },
+  "11": {
+    "test_mean": 62.14,
+    "test_std": 1.27,
+    "val_mean": 57.85,
+    "sec": 120
+  },
+  "12": {
+    "test_mean": 67.1,
+    "test_std": 0.32,
+    "val_mean": 61.82,
+    "sec": 112
+  },
+  "13": {
+    "test_mean": 67.59,
+    "test_std": 0.13,
+    "val_mean": 63.86,
+    "sec": 106
+  },
+  "14": {
+    "test_mean": 67.5,
+    "test_std": 0.42,
+    "val_mean": 64.72,
+    "sec": 103
+  },
+  "15": {
+    "test_mean": 65.91,
+    "test_std": 0.55,
+    "val_mean": 64.6,
+    "sec": 105
+  },
+  "16": {
+    "test_mean": 67.0,
+    "test_std": 0.62,
+    "val_mean": 63.05,
+    "sec": 108
+  },
+  "17": {
+    "test_mean": 66.58,
+    "test_std": 0.32,
+    "val_mean": 63.28,
+    "sec": 107
+  },
+  "18": {
+    "test_mean": 65.2,
+    "test_std": 0.81,
+    "val_mean": 62.75,
+    "sec": 105
+  },
+  "19": {
+    "test_mean": 67.67,
+    "test_std": 0.53,
+    "val_mean": 63.71,
+    "sec": 105
+  },
+  "20": {
+    "test_mean": 67.04,
+    "test_std": 2.0,
+    "val_mean": 63.53,
+    "sec": 109
+  },
+  "21": {
+    "test_mean": 64.69,
+    "test_std": 0.78,
+    "val_mean": 64.26,
+    "sec": 108
+  },
+  "22": {
+    "test_mean": 65.1,
+    "test_std": 0.38,
+    "val_mean": 64.1,
+    "sec": 112
+  },
+  "23": {
+    "test_mean": 63.96,
+    "test_std": 0.64,
+    "val_mean": 64.22,
+    "sec": 109
+  },
+  "24": {
+    "test_mean": 64.51,
+    "test_std": 0.26,
+    "val_mean": 65.24,
+    "sec": 104
+  },
+  "25": {
+    "test_mean": 64.42,
+    "test_std": 0.56,
+    "val_mean": 64.68,
+    "sec": 105
+  },
+  "26": {
+    "test_mean": 64.11,
+    "test_std": 0.98,
+    "val_mean": 65.61,
+    "sec": 104
+  },
+  "27": {
+    "test_mean": 67.58,
+    "test_std": 0.52,
+    "val_mean": 66.88,
+    "sec": 103
+  },
+  "28": {
+    "test_mean": 70.5,
+    "test_std": 1.17,
+    "val_mean": 68.55,
+    "sec": 105
+  }
+}

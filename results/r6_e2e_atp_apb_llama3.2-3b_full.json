@@ -1,0 +1,26 @@
+{
+  "bb": "llama3.2-3b",
+  "method": "(4) end-to-end ATP on APB (LoRA + bidir GRU ternary)",
+  "read_layer": 14,
+  "epochs": 6,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "test_set": "matched-294",
+  "test_stepacc_mean": 81.26,
+  "test_stepacc_std": 0.56,
+  "test_stepacc_seeds": [
+    81.05,
+    80.7,
+    82.03
+  ],
+  "test_exact_mean": 40.71,
+  "test_firsterr_mean": 62.36,
+  "val_best_seeds": [
+    83.19,
+    82.48,
+    84.15
+  ]
+}

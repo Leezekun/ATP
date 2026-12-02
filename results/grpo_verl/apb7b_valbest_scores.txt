@@ -1,0 +1,6 @@
+[apb7b_gs140] on matched-294: n=294/294  StepAcc=63.78  StepExact=28.91  FirstErrAcc=35.37  missing=5
+{"label": "apb7b_gs140", "n": 294, "step_acc": 63.78, "step_exact": 28.91, "first_err_acc": 35.37, "missing": 5}
+[apb7b_gs120] on matched-294: n=294/294  StepAcc=63.78  StepExact=30.61  FirstErrAcc=36.05  missing=4
+{"label": "apb7b_gs120", "n": 294, "step_acc": 63.78, "step_exact": 30.61, "first_err_acc": 36.05, "missing": 4}
+[apb7b_gs150] on matched-294: n=294/294  StepAcc=65.90  StepExact=29.25  FirstErrAcc=37.07  missing=5
+{"label": "apb7b_gs150", "n": 294, "step_acc": 65.9, "step_exact": 29.25, "first_err_acc": 37.07, "missing": 5}

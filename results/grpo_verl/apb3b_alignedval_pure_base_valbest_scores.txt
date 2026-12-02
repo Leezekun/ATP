@@ -1,0 +1,4 @@
+[apb3b_alignedval_pure_base_gs110] on matched-294: n=294/294  StepAcc=48.63  StepExact=23.13  FirstErrAcc=34.35  missing=48
+{"label": "apb3b_alignedval_pure_base_gs110", "n": 294, "step_acc": 48.63, "step_exact": 23.13, "first_err_acc": 34.35, "missing": 48}
+[apb3b_alignedval_pure_base_gs120] on matched-294: n=294/294  StepAcc=35.79  StepExact=21.09  FirstErrAcc=33.33  missing=82
+{"label": "apb3b_alignedval_pure_base_gs120", "n": 294, "step_acc": 35.79, "step_exact": 21.09, "first_err_acc": 33.33, "missing": 82}

@@ -1,0 +1,351 @@
+{
+  "test_n": 300,
+  "matched_n": 294,
+  "split": "results/phase_b/apb_split_700_300.json",
+  "released_on_300": {
+    "DeepSeek-V3.2": {
+      "StepAcc": 66.83,
+      "FirstErrAcc": 50.0,
+      "step_exact": 26.67,
+      "n": 300
+    },
+    "DeepSeek-V3.2-Thinking": {
+      "StepAcc": 69.42,
+      "FirstErrAcc": 57.67,
+      "step_exact": 30.0,
+      "n": 300
+    },
+    "GPT-5.2": {
+      "StepAcc": 66.87,
+      "FirstErrAcc": 52.33,
+      "step_exact": 28.67,
+      "n": 300
+    },
+    "GPT-5.2-Chat ": {
+      "StepAcc": 71.03,
+      "FirstErrAcc": 55.67,
+      "step_exact": 34.0,
+      "n": 300
+    },
+    "GPT-5.2-Thinking (medium) ": {
+      "StepAcc": 65.22,
+      "FirstErrAcc": 51.33,
+      "step_exact": 30.67,
+      "n": 300
+    },
+    "Gemini-3-Flash-Preview": {
+      "StepAcc": 78.07,
+      "FirstErrAcc": 49.0,
+      "step_exact": 40.33,
+      "n": 300
+    },
+    "Gemini-3-Flash-Preview-Thinking": {
+      "StepAcc": 80.9,
+      "FirstErrAcc": 62.0,
+      "step_exact": 43.33,
+      "n": 300
+    },
+    "Kimi-K2.5": {
+      "StepAcc": 68.92,
+      "FirstErrAcc": 56.67,
+      "step_exact": 31.0,
+      "n": 300
+    },
+    "Kimi-K2.5-Thinking": {
+      "StepAcc": 69.89,
+      "FirstErrAcc": 59.0,
+      "step_exact": 35.33,
+      "n": 300
+    },
+    "Llama-3.1-8B-Instruct": {
+      "StepAcc": 47.34,
+      "FirstErrAcc": 33.67,
+      "step_exact": 10.67,
+      "n": 300
+    },
+    "Llama-3.2-3B-Instruct": {
+      "StepAcc": 31.73,
+      "FirstErrAcc": 32.33,
+      "step_exact": 11.33,
+      "n": 300
+    },
+    "Llama-3.3-70B-Instruct": {
+      "StepAcc": 50.43,
+      "FirstErrAcc": 36.0,
+      "step_exact": 10.67,
+      "n": 300
+    },
+    "Qwen3-30B-A3B-Instruct-2507": {
+      "StepAcc": 63.5,
+      "FirstErrAcc": 37.33,
+      "step_exact": 22.67,
+      "n": 300
+    },
+    "Qwen3-30B-A3B-Thinking-2507": {
+      "StepAcc": 63.68,
+      "FirstErrAcc": 46.67,
+      "step_exact": 32.67,
+      "n": 300
+    },
+    "Qwen3-4B": {
+      "StepAcc": 48.96,
+      "FirstErrAcc": 33.67,
+      "step_exact": 23.0,
+      "n": 300
+    },
+    "Qwen3-4B-Instruct-2507": {
+      "StepAcc": 53.98,
+      "FirstErrAcc": 39.33,
+      "step_exact": 21.0,
+      "n": 300
+    },
+    "Qwen3-4B-Thinking": {
+      "StepAcc": 54.06,
+      "FirstErrAcc": 36.67,
+      "step_exact": 19.33,
+      "n": 300
+    },
+    "Qwen3-4B-Thinking-2507": {
+      "StepAcc": 55.1,
+      "FirstErrAcc": 39.33,
+      "step_exact": 26.67,
+      "n": 300
+    },
+    "Qwen3-8B": {
+      "StepAcc": 52.84,
+      "FirstErrAcc": 36.67,
+      "step_exact": 20.0,
+      "n": 300
+    },
+    "Qwen3-8B-Thinking": {
+      "StepAcc": 56.89,
+      "FirstErrAcc": 40.33,
+      "step_exact": 23.0,
+      "n": 300
+    }
+  },
+  "released_on_matched": {
+    "DeepSeek-V3.2": {
+      "StepAcc": 69.46,
+      "FirstErrAcc": 50.68,
+      "step_exact": 27.21,
+      "n": 294
+    },
+    "DeepSeek-V3.2-Thinking": {
+      "StepAcc": 72.04,
+      "FirstErrAcc": 58.84,
+      "step_exact": 30.61,
+      "n": 294
+    },
+    "GPT-5.2": {
+      "StepAcc": 67.89,
+      "FirstErrAcc": 52.72,
+      "step_exact": 29.25,
+      "n": 294
+    },
+    "GPT-5.2-Chat ": {
+      "StepAcc": 70.91,
+      "FirstErrAcc": 56.8,
+      "step_exact": 34.69,
+      "n": 294
+    },
+    "GPT-5.2-Thinking (medium) ": {
+      "StepAcc": 66.37,
+      "FirstErrAcc": 52.38,
+      "step_exact": 31.29,
+      "n": 294
+    },
+    "Gemini-3-Flash-Preview": {
+      "StepAcc": 77.6,
+      "FirstErrAcc": 49.66,
+      "step_exact": 41.16,
+      "n": 294
+    },
+    "Gemini-3-Flash-Preview-Thinking": {
+      "StepAcc": 82.07,
+      "FirstErrAcc": 62.93,
+      "step_exact": 44.22,
+      "n": 294
+    },
+    "Kimi-K2.5": {
+      "StepAcc": 69.3,
+      "FirstErrAcc": 57.48,
+      "step_exact": 31.63,
+      "n": 294
+    },
+    "Kimi-K2.5-Thinking": {
+      "StepAcc": 74.28,
+      "FirstErrAcc": 60.2,
+      "step_exact": 36.05,
+      "n": 294
+    },
+    "Llama-3.1-8B-Instruct": {
+      "StepAcc": 50.67,
+      "FirstErrAcc": 34.35,
+      "step_exact": 10.88,
+      "n": 294
+    },
+    "Llama-3.2-3B-Instruct": {
+      "StepAcc": 33.99,
+      "FirstErrAcc": 32.99,
+      "step_exact": 11.56,
+      "n": 294
+    },
+    "Llama-3.3-70B-Instruct": {
+      "StepAcc": 53.99,
+      "FirstErrAcc": 36.73,
+      "step_exact": 10.88,
+      "n": 294
+    },
+    "Qwen3-30B-A3B-Instruct-2507": {
+      "StepAcc": 66.21,
+      "FirstErrAcc": 38.1,
+      "step_exact": 23.13,
+      "n": 294
+    },
+    "Qwen3-30B-A3B-Thinking-2507": {
+      "StepAcc": 68.17,
+      "FirstErrAcc": 47.62,
+      "step_exact": 33.33,
+      "n": 294
+    },
+    "Qwen3-4B": {
+      "StepAcc": 52.11,
+      "FirstErrAcc": 34.35,
+      "step_exact": 23.47,
+      "n": 294
+    },
+    "Qwen3-4B-Instruct-2507": {
+      "StepAcc": 57.79,
+      "FirstErrAcc": 40.14,
+      "step_exact": 21.43,
+      "n": 294
+    },
+    "Qwen3-4B-Thinking": {
+      "StepAcc": 57.48,
+      "FirstErrAcc": 37.41,
+      "step_exact": 19.73,
+      "n": 294
+    },
+    "Qwen3-4B-Thinking-2507": {
+      "StepAcc": 58.89,
+      "FirstErrAcc": 40.14,
+      "step_exact": 27.21,
+      "n": 294
+    },
+    "Qwen3-8B": {
+      "StepAcc": 56.81,
+      "FirstErrAcc": 37.41,
+      "step_exact": 20.41,
+      "n": 294
+    },
+    "Qwen3-8B-Thinking": {
+      "StepAcc": 60.88,
+      "FirstErrAcc": 40.82,
+      "step_exact": 23.47,
+      "n": 294
+    }
+  },
+  "ours_on_300": {
+    "deepseek-v4-flash": {
+      "StepAcc": 68.37,
+      "FirstErrAcc": 53.49,
+      "step_exact": 33.22,
+      "n": 301
+    },
+    "deepseek-v4-pro": {
+      "StepAcc": 67.09,
+      "FirstErrAcc": 59.08,
+      "step_exact": 31.35,
+      "n": 303
+    },
+    "gpt-5.4": {
+      "StepAcc": 74.73,
+      "FirstErrAcc": 57.0,
+      "step_exact": 31.67,
+      "n": 300
+    }
+  },
+  "ours_on_matched": {
+    "deepseek-v4-flash": {
+      "StepAcc": 71.76,
+      "FirstErrAcc": 54.58,
+      "step_exact": 33.9,
+      "n": 295
+    },
+    "deepseek-v4-pro": {
+      "StepAcc": 70.9,
+      "FirstErrAcc": 60.27,
+      "step_exact": 31.99,
+      "n": 297
+    },
+    "gpt-5.4": {
+      "StepAcc": 74.39,
+      "FirstErrAcc": 57.14,
+      "step_exact": 31.97,
+      "n": 294
+    }
+  },
+  "released_full1000": {
+    "DeepSeek-V3.2": {
+      "StepAcc": 71.43
+    },
+    "DeepSeek-V3.2-Thinking": {
+      "StepAcc": 72.78
+    },
+    "GPT-5.2": {
+      "StepAcc": 70.08
+    },
+    "GPT-5.2-Chat ": {
+      "StepAcc": 74.81
+    },
+    "GPT-5.2-Thinking (medium) ": {
+      "StepAcc": 70.97
+    },
+    "Gemini-3-Flash-Preview": {
+      "StepAcc": 78.29
+    },
+    "Gemini-3-Flash-Preview-Thinking": {
+      "StepAcc": 81.58
+    },
+    "Kimi-K2.5": {
+      "StepAcc": 71.35
+    },
+    "Kimi-K2.5-Thinking": {
+      "StepAcc": 75.86
+    },
+    "Llama-3.1-8B-Instruct": {
+      "StepAcc": 52.3
+    },
+    "Llama-3.2-3B-Instruct": {
+      "StepAcc": 35.33
+    },
+    "Llama-3.3-70B-Instruct": {
+      "StepAcc": 54.44
+    },
+    "Qwen3-30B-A3B-Instruct-2507": {
+      "StepAcc": 65.05
+    },
+    "Qwen3-30B-A3B-Thinking-2507": {
+      "StepAcc": 68.52
+    },
+    "Qwen3-4B": {
+      "StepAcc": 55.87
+    },
+    "Qwen3-4B-Instruct-2507": {
+      "StepAcc": 58.91
+    },
+    "Qwen3-4B-Thinking": {
+      "StepAcc": 58.8
+    },
+    "Qwen3-4B-Thinking-2507": {
+      "StepAcc": 60.03
+    },
+    "Qwen3-8B": {
+      "StepAcc": 57.06
+    },
+    "Qwen3-8B-Thinking": {
+      "StepAcc": 63.25
+    }
+  }
+}

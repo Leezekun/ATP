@@ -1,0 +1,28 @@
+{
+  "bb": "llama3.2-3b",
+  "feat": "sft_apb",
+  "method": "(3) SFT-then-ATP on APB (bidir GRU ternary on traj-SFT'd backbone)",
+  "best_layer": 16,
+  "n_layers": 29,
+  "linear_val_stepacc": 74.85,
+  "epochs": 40,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "test_stepacc_mean": 78.14,
+  "test_stepacc_std": 0.45,
+  "test_stepacc_seeds": [
+    78.58,
+    78.31,
+    77.53
+  ],
+  "test_exact_mean": 35.83,
+  "test_firsterr_mean": 53.4,
+  "val_best_seeds": [
+    81.53,
+    80.69,
+    80.81
+  ]
+}

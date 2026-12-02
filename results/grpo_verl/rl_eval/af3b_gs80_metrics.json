@@ -1,0 +1,14 @@
+{
+  "tag": "af3b_re80_gs80",
+  "n": 332,
+  "n_safe": 169,
+  "n_unsafe": 163,
+  "n_U_det": 0,
+  "exact_f1": 0.0,
+  "precision_step": 0.0,
+  "recall_step": 0.0,
+  "ass_mean": null,
+  "far": 0.0,
+  "step_acc": 50.903614457831324,
+  "agent_acc": null
+}

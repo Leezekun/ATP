@@ -1,0 +1,35 @@
+{
+  "llama3.2-3b": {
+    "n": 166,
+    "layer": 28,
+    "renderer": "observer",
+    "first-B": {
+      "exact_localization": [
+        0.8,
+        0.75
+      ],
+      "detection_recall": [
+        6.83,
+        1.5
+      ],
+      "exact_f1": [
+        1.48,
+        1.38
+      ]
+    },
+    "argmax": {
+      "exact_localization": [
+        15.06,
+        1.77
+      ],
+      "detection_recall": [
+        100.0,
+        0.0
+      ],
+      "exact_f1": [
+        15.06,
+        1.77
+      ]
+    }
+  }
+}

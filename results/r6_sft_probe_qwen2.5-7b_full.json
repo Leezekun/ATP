@@ -1,0 +1,35 @@
+{
+  "bb": "qwen2.5-7b",
+  "feat": "sft_ps",
+  "best_layer": 26,
+  "n_layers": 29,
+  "linear_val_f1": 98.09,
+  "gru_test_f1_mean": 76.42,
+  "gru_test_f1_std": 0.39,
+  "gru_test_f1_seeds": [
+    76.92,
+    75.97,
+    76.38
+  ],
+  "gru_test_far_mean": 3.35,
+  "gru_test_precision_mean": 82.02,
+  "gru_test_precision_seeds": [
+    84.56,
+    80.69,
+    80.82
+  ],
+  "gru_test_recall_mean": 71.57,
+  "gru_test_recall_seeds": [
+    70.55,
+    71.78,
+    72.39
+  ],
+  "gru_test_ass_mean": 0.34,
+  "gru_test_ass_seeds": [
+    0.1590909090909091,
+    0.41304347826086957,
+    0.44285714285714284
+  ],
+  "base_atp_f1": 70.34,
+  "sft_gen_f1": 85.62
+}

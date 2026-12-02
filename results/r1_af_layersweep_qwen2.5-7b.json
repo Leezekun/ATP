@@ -1,0 +1,92 @@
+{
+  "14": {
+    "test_mean": 67.54,
+    "test_std": 1.08,
+    "val_mean": 65.14,
+    "sec": 119
+  },
+  "15": {
+    "test_mean": 68.02,
+    "test_std": 0.78,
+    "val_mean": 66.81,
+    "sec": 116
+  },
+  "16": {
+    "test_mean": 71.23,
+    "test_std": 0.67,
+    "val_mean": 66.45,
+    "sec": 114
+  },
+  "17": {
+    "test_mean": 71.51,
+    "test_std": 0.26,
+    "val_mean": 67.02,
+    "sec": 113
+  },
+  "18": {
+    "test_mean": 70.78,
+    "test_std": 1.14,
+    "val_mean": 68.58,
+    "sec": 116
+  },
+  "19": {
+    "test_mean": 70.4,
+    "test_std": 0.8,
+    "val_mean": 71.47,
+    "sec": 114
+  },
+  "20": {
+    "test_mean": 72.92,
+    "test_std": 0.97,
+    "val_mean": 72.77,
+    "sec": 114
+  },
+  "21": {
+    "test_mean": 71.4,
+    "test_std": 0.8,
+    "val_mean": 71.37,
+    "sec": 115
+  },
+  "22": {
+    "test_mean": 72.19,
+    "test_std": 1.26,
+    "val_mean": 71.79,
+    "sec": 114
+  },
+  "23": {
+    "test_mean": 70.63,
+    "test_std": 0.45,
+    "val_mean": 71.33,
+    "sec": 114
+  },
+  "24": {
+    "test_mean": 70.12,
+    "test_std": 0.81,
+    "val_mean": 70.95,
+    "sec": 112
+  },
+  "25": {
+    "test_mean": 70.59,
+    "test_std": 0.55,
+    "val_mean": 73.12,
+    "sec": 112
+  },
+  "26": {
+    "test_mean": 70.58,
+    "test_std": 2.09,
+    "val_mean": 72.43,
+    "sec": 112
+  },
+  "27": {
+    "test_mean": 69.14,
+    "test_std": 1.19,
+    "val_mean": 71.76,
+    "sec": 115
+  },
+  "28": {
+    "test_mean": 68.0,
+    "test_std": 0.56,
+    "val_mean": 71.0,
+    "sec": 114
+  }
+}

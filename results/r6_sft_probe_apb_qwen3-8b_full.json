@@ -1,0 +1,28 @@
+{
+  "bb": "qwen3-8b",
+  "feat": "sft_apb",
+  "method": "(3) SFT-then-ATP on APB (bidir GRU ternary on traj-SFT'd backbone)",
+  "best_layer": 26,
+  "n_layers": 37,
+  "linear_val_stepacc": 78.68,
+  "epochs": 40,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "test_stepacc_mean": 78.49,
+  "test_stepacc_std": 0.61,
+  "test_stepacc_seeds": [
+    78.62,
+    79.17,
+    77.68
+  ],
+  "test_exact_mean": 37.41,
+  "test_firsterr_mean": 55.78,
+  "val_best_seeds": [
+    80.13,
+    80.92,
+    80.13
+  ]
+}

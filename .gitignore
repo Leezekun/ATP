@@ -1,0 +1,14 @@
+# local data, caches and heavy intermediates (see README: Data and models)
+data/
+unified/
+features/
+external/
+models/
+logs/
+latex/
+results/sft/
+results/sft_prefix/
+
+__pycache__/
+*.pyc
+.env

@@ -1,0 +1,92 @@
+{
+  "test_n": 300,
+  "matched_n": 294,
+  "on_300": {
+    "prompting/qwen3-8b": {
+      "StepAcc": 45.3,
+      "FirstErrAcc": 37.67,
+      "step_exact": 24.67,
+      "n": 300,
+      "missing_or_failed": 18
+    },
+    "prompting/qwen25-7b": {
+      "StepAcc": 41.53,
+      "FirstErrAcc": 34.0,
+      "step_exact": 10.67,
+      "n": 300,
+      "missing_or_failed": 18
+    },
+    "prompting/llama32-3b": {
+      "StepAcc": 22.04,
+      "FirstErrAcc": 33.33,
+      "step_exact": 4.0,
+      "n": 300,
+      "missing_or_failed": 108
+    },
+    "sfttraj/qwen3-8b": {
+      "StepAcc": 64.54,
+      "FirstErrAcc": 56.33,
+      "step_exact": 38.67,
+      "n": 300,
+      "missing_or_failed": 7
+    },
+    "sfttraj/qwen25-7b": {
+      "StepAcc": 64.86,
+      "FirstErrAcc": 56.33,
+      "step_exact": 40.33,
+      "n": 300,
+      "missing_or_failed": 8
+    },
+    "sfttraj/llama32-3b": {
+      "StepAcc": 62.89,
+      "FirstErrAcc": 50.33,
+      "step_exact": 35.33,
+      "n": 300,
+      "missing_or_failed": 7
+    }
+  },
+  "on_matched": {
+    "prompting/qwen3-8b": {
+      "StepAcc": 49.41,
+      "FirstErrAcc": 38.44,
+      "step_exact": 25.17,
+      "n": 294,
+      "missing_or_failed": 12
+    },
+    "prompting/qwen25-7b": {
+      "StepAcc": 44.95,
+      "FirstErrAcc": 34.69,
+      "step_exact": 10.88,
+      "n": 294,
+      "missing_or_failed": 13
+    },
+    "prompting/llama32-3b": {
+      "StepAcc": 24.04,
+      "FirstErrAcc": 34.01,
+      "step_exact": 4.08,
+      "n": 294,
+      "missing_or_failed": 102
+    },
+    "sfttraj/qwen3-8b": {
+      "StepAcc": 70.4,
+      "FirstErrAcc": 57.48,
+      "step_exact": 39.46,
+      "n": 294,
+      "missing_or_failed": 1
+    },
+    "sfttraj/qwen25-7b": {
+      "StepAcc": 70.75,
+      "FirstErrAcc": 57.48,
+      "step_exact": 41.16,
+      "n": 294,
+      "missing_or_failed": 2
+    },
+    "sfttraj/llama32-3b": {
+      "StepAcc": 68.6,
+      "FirstErrAcc": 51.36,
+      "step_exact": 36.05,
+      "n": 294,
+      "missing_or_failed": 2
+    }
+  }
+}

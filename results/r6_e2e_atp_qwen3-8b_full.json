@@ -1,0 +1,52 @@
+{
+  "bb": "qwen3-8b",
+  "method": "(4) end-to-end ATP (LoRA backbone + GRU head, joint BIO)",
+  "read_layer": 24,
+  "head_lr": 0.001,
+  "b_weight": 4.0,
+  "epochs": 6,
+  "lr": 0.0002,
+  "accum": 4,
+  "max_len": 8192,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "test_f1_mean": 80.15,
+  "test_f1_std": 3.7,
+  "test_f1_seeds": [
+    81.53,
+    83.83,
+    75.08
+  ],
+  "test_far_mean": 0.79,
+  "test_precision_mean": 85.79,
+  "test_precision_seeds": [
+    84.77,
+    90.71,
+    81.88
+  ],
+  "test_recall_mean": 75.26,
+  "test_recall_seeds": [
+    78.53,
+    77.91,
+    69.33
+  ],
+  "test_ass_mean": 0.3,
+  "test_ass_seeds": [
+    0.436241610738255,
+    0.20714285714285716,
+    0.2647058823529412
+  ],
+  "val_best_seeds": [
+    79.21,
+    80.0,
+    77.53
+  ],
+  "ref": {
+    "(1)_base_atp": 70.99,
+    "(2)_sft_gen": 78.88,
+    "(3)_probe_on_sftd": 79.39
+  }
+}

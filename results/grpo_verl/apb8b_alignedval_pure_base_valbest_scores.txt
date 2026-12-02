@@ -1,0 +1,7 @@
+[apb8b_alignedval_pure_base_gs140] on matched-294: n=294/294  StepAcc=56.50  StepExact=27.21  FirstErrAcc=38.10  missing=4
+{"label": "apb8b_alignedval_pure_base_gs140", "n": 294, "step_acc": 56.5, "step_exact": 27.21, "first_err_acc": 38.1, "missing": 4}
+[apb8b_alignedval_pure_base_gs120] on matched-294: n=294/294  StepAcc=53.99  StepExact=25.85  FirstErrAcc=37.76  missing=5
+{"label": "apb8b_alignedval_pure_base_gs120", "n": 294, "step_acc": 53.99, "step_exact": 25.85, "first_err_acc": 37.76, "missing": 5}
+[apb8b_alignedval_pure_base_gs150] on matched-294: n=294/294  StepAcc=56.46  StepExact=27.89  FirstErrAcc=38.10  missing=4
+{"label": "apb8b_alignedval_pure_base_gs150", "n": 294, "step_acc": 56.46, "step_exact": 27.89, "first_err_acc": 38.1, "missing": 4}
+# NOTE: gs150 above is a dedup-clean first-attempt score (preds.dedup.jsonl); it is a band reference only and has no val score.

@@ -1,0 +1,1246 @@
+{
+  "results": {
+    "qwen3-8b": {
+      "tau_atp": 0.53,
+      "sft_src": "canonical-harness",
+      "n": 332,
+      "atp_only_f1": 70.99,
+      "sft_only_f1": 85.44,
+      "M_cache_s": 0.3231397792640918,
+      "N_sft_s": 13.772734309702273,
+      "deploy_points": [
+        {
+          "val_target_esc": 0.3,
+          "tau_c": 0.37497113919258124,
+          "test_esc_frac": 0.295,
+          "test_f1": 83.01,
+          "test_latency_s": 4.48
+        }
+      ],
+      "deploy_curve": [
+        {
+          "val_target_esc": 0.0,
+          "tau_c": 0.0010335135459900169,
+          "test_esc_frac": 0.003,
+          "test_f1": 70.99,
+          "test_latency_s": 0.37
+        },
+        {
+          "val_target_esc": 0.025,
+          "tau_c": 0.03684431266784669,
+          "test_esc_frac": 0.015,
+          "test_f1": 72.11,
+          "test_latency_s": 0.54
+        },
+        {
+          "val_target_esc": 0.05,
+          "tau_c": 0.08781395673751831,
+          "test_esc_frac": 0.057,
+          "test_f1": 75.09,
+          "test_latency_s": 1.13
+        },
+        {
+          "val_target_esc": 0.075,
+          "tau_c": 0.13433390462398534,
+          "test_esc_frac": 0.078,
+          "test_f1": 75.0,
+          "test_latency_s": 1.43
+        },
+        {
+          "val_target_esc": 0.1,
+          "tau_c": 0.16635488748550417,
+          "test_esc_frac": 0.09,
+          "test_f1": 75.68,
+          "test_latency_s": 1.6
+        },
+        {
+          "val_target_esc": 0.125,
+          "tau_c": 0.19276696324348452,
+          "test_esc_frac": 0.105,
+          "test_f1": 75.25,
+          "test_latency_s": 1.81
+        },
+        {
+          "val_target_esc": 0.15,
+          "tau_c": 0.23293701291084298,
+          "test_esc_frac": 0.139,
+          "test_f1": 76.25,
+          "test_latency_s": 2.28
+        },
+        {
+          "val_target_esc": 0.175,
+          "tau_c": 0.27762012958526616,
+          "test_esc_frac": 0.178,
+          "test_f1": 77.59,
+          "test_latency_s": 2.83
+        },
+        {
+          "val_target_esc": 0.2,
+          "tau_c": 0.3026825574636459,
+          "test_esc_frac": 0.202,
+          "test_f1": 79.47,
+          "test_latency_s": 3.17
+        },
+        {
+          "val_target_esc": 0.225,
+          "tau_c": 0.31819081425666806,
+          "test_esc_frac": 0.211,
+          "test_f1": 80.53,
+          "test_latency_s": 3.3
+        },
+        {
+          "val_target_esc": 0.25,
+          "tau_c": 0.3367829036712646,
+          "test_esc_frac": 0.241,
+          "test_f1": 80.53,
+          "test_latency_s": 3.72
+        },
+        {
+          "val_target_esc": 0.275,
+          "tau_c": 0.3569298994541168,
+          "test_esc_frac": 0.277,
+          "test_f1": 82.74,
+          "test_latency_s": 4.23
+        },
+        {
+          "val_target_esc": 0.3,
+          "tau_c": 0.37497113919258124,
+          "test_esc_frac": 0.295,
+          "test_f1": 83.01,
+          "test_latency_s": 4.48
+        },
+        {
+          "val_target_esc": 0.325,
+          "tau_c": 0.3934226875901223,
+          "test_esc_frac": 0.31,
+          "test_f1": 83.12,
+          "test_latency_s": 4.7
+        },
+        {
+          "val_target_esc": 0.35,
+          "tau_c": 0.4049516814947129,
+          "test_esc_frac": 0.343,
+          "test_f1": 83.77,
+          "test_latency_s": 5.16
+        },
+        {
+          "val_target_esc": 0.375,
+          "tau_c": 0.41668306544423106,
+          "test_esc_frac": 0.361,
+          "test_f1": 83.77,
+          "test_latency_s": 5.42
+        },
+        {
+          "val_target_esc": 0.4,
+          "tau_c": 0.42683360350131994,
+          "test_esc_frac": 0.377,
+          "test_f1": 83.5,
+          "test_latency_s": 5.63
+        },
+        {
+          "val_target_esc": 0.425,
+          "tau_c": 0.4328604841828346,
+          "test_esc_frac": 0.401,
+          "test_f1": 83.5,
+          "test_latency_s": 5.97
+        },
+        {
+          "val_target_esc": 0.45,
+          "tau_c": 0.4429443788528442,
+          "test_esc_frac": 0.44,
+          "test_f1": 83.5,
+          "test_latency_s": 6.52
+        },
+        {
+          "val_target_esc": 0.475,
+          "tau_c": 0.44842993941903114,
+          "test_esc_frac": 0.458,
+          "test_f1": 83.5,
+          "test_latency_s": 6.78
+        },
+        {
+          "val_target_esc": 0.5,
+          "tau_c": 0.45751348257064817,
+          "test_esc_frac": 0.5,
+          "test_f1": 83.5,
+          "test_latency_s": 7.37
+        },
+        {
+          "val_target_esc": 0.525,
+          "tau_c": 0.46231163263320924,
+          "test_esc_frac": 0.53,
+          "test_f1": 83.87,
+          "test_latency_s": 7.8
+        },
+        {
+          "val_target_esc": 0.55,
+          "tau_c": 0.46418012404441833,
+          "test_esc_frac": 0.548,
+          "test_f1": 84.24,
+          "test_latency_s": 8.05
+        },
+        {
+          "val_target_esc": 0.575,
+          "tau_c": 0.46541443124413495,
+          "test_esc_frac": 0.563,
+          "test_f1": 84.24,
+          "test_latency_s": 8.26
+        },
+        {
+          "val_target_esc": 0.6,
+          "tau_c": 0.4665807265043259,
+          "test_esc_frac": 0.578,
+          "test_f1": 84.24,
+          "test_latency_s": 8.47
+        },
+        {
+          "val_target_esc": 0.625,
+          "tau_c": 0.4674527198076248,
+          "test_esc_frac": 0.602,
+          "test_f1": 84.24,
+          "test_latency_s": 8.81
+        },
+        {
+          "val_target_esc": 0.65,
+          "tau_c": 0.46812399148941036,
+          "test_esc_frac": 0.614,
+          "test_f1": 84.24,
+          "test_latency_s": 8.98
+        },
+        {
+          "val_target_esc": 0.675,
+          "tau_c": 0.469199116230011,
+          "test_esc_frac": 0.639,
+          "test_f1": 84.24,
+          "test_latency_s": 9.32
+        },
+        {
+          "val_target_esc": 0.7,
+          "tau_c": 0.47012203311920164,
+          "test_esc_frac": 0.663,
+          "test_f1": 84.24,
+          "test_latency_s": 9.66
+        },
+        {
+          "val_target_esc": 0.725,
+          "tau_c": 0.4822477868944407,
+          "test_esc_frac": 0.702,
+          "test_f1": 84.98,
+          "test_latency_s": 10.22
+        },
+        {
+          "val_target_esc": 0.75,
+          "tau_c": 0.48815447717905047,
+          "test_esc_frac": 0.723,
+          "test_f1": 84.98,
+          "test_latency_s": 10.51
+        },
+        {
+          "val_target_esc": 0.775,
+          "tau_c": 0.495381245687604,
+          "test_esc_frac": 0.747,
+          "test_f1": 84.98,
+          "test_latency_s": 10.85
+        },
+        {
+          "val_target_esc": 0.8,
+          "tau_c": 0.5004928655177355,
+          "test_esc_frac": 0.792,
+          "test_f1": 85.35,
+          "test_latency_s": 11.49
+        },
+        {
+          "val_target_esc": 0.825,
+          "tau_c": 0.5030173649266363,
+          "test_esc_frac": 0.807,
+          "test_f1": 85.35,
+          "test_latency_s": 11.7
+        },
+        {
+          "val_target_esc": 0.85,
+          "tau_c": 0.5052672672271729,
+          "test_esc_frac": 0.825,
+          "test_f1": 85.35,
+          "test_latency_s": 11.96
+        },
+        {
+          "val_target_esc": 0.875,
+          "tau_c": 0.5112203012406826,
+          "test_esc_frac": 0.883,
+          "test_f1": 85.35,
+          "test_latency_s": 12.76
+        },
+        {
+          "val_target_esc": 0.9,
+          "tau_c": 0.5150658100098372,
+          "test_esc_frac": 0.892,
+          "test_f1": 85.71,
+          "test_latency_s": 12.89
+        },
+        {
+          "val_target_esc": 0.925,
+          "tau_c": 0.5173947749845684,
+          "test_esc_frac": 0.907,
+          "test_f1": 85.71,
+          "test_latency_s": 13.1
+        },
+        {
+          "val_target_esc": 0.95,
+          "tau_c": 0.5227909563295544,
+          "test_esc_frac": 0.952,
+          "test_f1": 85.44,
+          "test_latency_s": 13.74
+        },
+        {
+          "val_target_esc": 0.975,
+          "tau_c": 0.5254746232368053,
+          "test_esc_frac": 0.979,
+          "test_f1": 85.44,
+          "test_latency_s": 14.12
+        },
+        {
+          "val_target_esc": 1.0,
+          "tau_c": 0.5291198106436059,
+          "test_esc_frac": 1.0,
+          "test_f1": 85.44,
+          "test_latency_s": 14.42
+        }
+      ],
+      "oracle": [
+        {
+          "f": 0.0,
+          "f1": 70.98976109215018,
+          "latency_s": 0.3231397792640918
+        },
+        {
+          "f": 0.05,
+          "f1": 75.7679180887372,
+          "latency_s": 1.0279334837124101
+        },
+        {
+          "f": 0.1,
+          "f1": 75.2542372881356,
+          "latency_s": 1.7327271881607285
+        },
+        {
+          "f": 0.15000000000000002,
+          "f1": 76.25418060200668,
+          "latency_s": 2.437520892609047
+        },
+        {
+          "f": 0.2,
+          "f1": 79.47019867549669,
+          "latency_s": 3.142314597057365
+        },
+        {
+          "f": 0.25,
+          "f1": 80.92105263157895,
+          "latency_s": 3.847108301505683
+        },
+        {
+          "f": 0.30000000000000004,
+          "f1": 82.73615635179152,
+          "latency_s": 4.551902005954002
+        },
+        {
+          "f": 0.35000000000000003,
+          "f1": 83.76623376623375,
+          "latency_s": 5.25669571040232
+        },
+        {
+          "f": 0.4,
+          "f1": 83.49514563106796,
+          "latency_s": 5.9614894148506385
+        },
+        {
+          "f": 0.45,
+          "f1": 83.49514563106796,
+          "latency_s": 6.6662831192989564
+        },
+        {
+          "f": 0.5,
+          "f1": 83.49514563106796,
+          "latency_s": 7.371076823747274
+        },
+        {
+          "f": 0.55,
+          "f1": 84.24437299035368,
+          "latency_s": 8.075870528195594
+        },
+        {
+          "f": 0.6000000000000001,
+          "f1": 84.24437299035368,
+          "latency_s": 8.780664232643913
+        },
+        {
+          "f": 0.65,
+          "f1": 84.24437299035368,
+          "latency_s": 9.48545793709223
+        },
+        {
+          "f": 0.7000000000000001,
+          "f1": 84.61538461538461,
+          "latency_s": 10.190251641540549
+        },
+        {
+          "f": 0.75,
+          "f1": 84.98402555910542,
+          "latency_s": 10.895045345988866
+        },
+        {
+          "f": 0.8,
+          "f1": 85.35031847133759,
+          "latency_s": 11.599839050437186
+        },
+        {
+          "f": 0.8500000000000001,
+          "f1": 85.35031847133759,
+          "latency_s": 12.304632754885505
+        },
+        {
+          "f": 0.9,
+          "f1": 85.71428571428571,
+          "latency_s": 13.009426459333822
+        },
+        {
+          "f": 0.9500000000000001,
+          "f1": 85.44303797468355,
+          "latency_s": 13.71422016378214
+        },
+        {
+          "f": 1.0,
+          "f1": 85.44303797468355,
+          "latency_s": 14.419013868230458
+        }
+      ]
+    },
+    "qwen2.5-7b": {
+      "tau_atp": 0.355,
+      "sft_src": "canonical-harness",
+      "n": 332,
+      "atp_only_f1": 70.34,
+      "sft_only_f1": 80.5,
+      "M_cache_s": 0.2670424527208995,
+      "N_sft_s": 12.938906653480329,
+      "deploy_points": [
+        {
+          "val_target_esc": 0.3,
+          "tau_c": 0.30215043753385545,
+          "test_esc_frac": 0.274,
+          "test_f1": 79.87,
+          "test_latency_s": 3.89
+        }
+      ],
+      "deploy_curve": [
+        {
+          "val_target_esc": 0.0,
+          "tau_c": 0.00038252353668211114,
+          "test_esc_frac": 0.0,
+          "test_f1": 70.34,
+          "test_latency_s": 0.27
+        },
+        {
+          "val_target_esc": 0.025,
+          "tau_c": 0.05205424296855929,
+          "test_esc_frac": 0.027,
+          "test_f1": 73.65,
+          "test_latency_s": 0.63
+        },
+        {
+          "val_target_esc": 0.05,
+          "tau_c": 0.10042953014373783,
+          "test_esc_frac": 0.048,
+          "test_f1": 76.0,
+          "test_latency_s": 0.9
+        },
+        {
+          "val_target_esc": 0.075,
+          "tau_c": 0.1586097079515457,
+          "test_esc_frac": 0.072,
+          "test_f1": 77.08,
+          "test_latency_s": 1.22
+        },
+        {
+          "val_target_esc": 0.1,
+          "tau_c": 0.19921227741241454,
+          "test_esc_frac": 0.099,
+          "test_f1": 77.89,
+          "test_latency_s": 1.58
+        },
+        {
+          "val_target_esc": 0.125,
+          "tau_c": 0.20648362815380095,
+          "test_esc_frac": 0.117,
+          "test_f1": 78.55,
+          "test_latency_s": 1.82
+        },
+        {
+          "val_target_esc": 0.15,
+          "tau_c": 0.228901429772377,
+          "test_esc_frac": 0.142,
+          "test_f1": 79.34,
+          "test_latency_s": 2.14
+        },
+        {
+          "val_target_esc": 0.175,
+          "tau_c": 0.2463080535829067,
+          "test_esc_frac": 0.163,
+          "test_f1": 78.83,
+          "test_latency_s": 2.41
+        },
+        {
+          "val_target_esc": 0.2,
+          "tau_c": 0.2625120115280152,
+          "test_esc_frac": 0.178,
+          "test_f1": 79.22,
+          "test_latency_s": 2.61
+        },
+        {
+          "val_target_esc": 0.225,
+          "tau_c": 0.27665128231048586,
+          "test_esc_frac": 0.205,
+          "test_f1": 79.1,
+          "test_latency_s": 2.97
+        },
+        {
+          "val_target_esc": 0.25,
+          "tau_c": 0.28775190889835356,
+          "test_esc_frac": 0.247,
+          "test_f1": 79.87,
+          "test_latency_s": 3.53
+        },
+        {
+          "val_target_esc": 0.275,
+          "tau_c": 0.29389150395989416,
+          "test_esc_frac": 0.256,
+          "test_f1": 79.87,
+          "test_latency_s": 3.65
+        },
+        {
+          "val_target_esc": 0.3,
+          "tau_c": 0.30215043753385545,
+          "test_esc_frac": 0.274,
+          "test_f1": 79.87,
+          "test_latency_s": 3.89
+        },
+        {
+          "val_target_esc": 0.325,
+          "tau_c": 0.3071920759230852,
+          "test_esc_frac": 0.28,
+          "test_f1": 79.87,
+          "test_latency_s": 3.97
+        },
+        {
+          "val_target_esc": 0.35,
+          "tau_c": 0.3123324128687382,
+          "test_esc_frac": 0.304,
+          "test_f1": 80.0,
+          "test_latency_s": 4.28
+        },
+        {
+          "val_target_esc": 0.375,
+          "tau_c": 0.31609897084534166,
+          "test_esc_frac": 0.307,
+          "test_f1": 80.0,
+          "test_latency_s": 4.32
+        },
+        {
+          "val_target_esc": 0.4,
+          "tau_c": 0.3224622632563114,
+          "test_esc_frac": 0.34,
+          "test_f1": 80.38,
+          "test_latency_s": 4.76
+        },
+        {
+          "val_target_esc": 0.425,
+          "tau_c": 0.32545269459486004,
+          "test_esc_frac": 0.349,
+          "test_f1": 80.38,
+          "test_latency_s": 4.88
+        },
+        {
+          "val_target_esc": 0.45,
+          "tau_c": 0.3282916120439768,
+          "test_esc_frac": 0.358,
+          "test_f1": 80.76,
+          "test_latency_s": 5.0
+        },
+        {
+          "val_target_esc": 0.475,
+          "tau_c": 0.3327443382889032,
+          "test_esc_frac": 0.401,
+          "test_f1": 80.76,
+          "test_latency_s": 5.56
+        },
+        {
+          "val_target_esc": 0.5,
+          "tau_c": 0.33641812719404696,
+          "test_esc_frac": 0.413,
+          "test_f1": 80.76,
+          "test_latency_s": 5.72
+        },
+        {
+          "val_target_esc": 0.525,
+          "tau_c": 0.3398297325894236,
+          "test_esc_frac": 0.452,
+          "test_f1": 80.76,
+          "test_latency_s": 6.23
+        },
+        {
+          "val_target_esc": 0.55,
+          "tau_c": 0.3410155876725912,
+          "test_esc_frac": 0.467,
+          "test_f1": 80.25,
+          "test_latency_s": 6.43
+        },
+        {
+          "val_target_esc": 0.575,
+          "tau_c": 0.34405817223712803,
+          "test_esc_frac": 0.521,
+          "test_f1": 80.25,
+          "test_latency_s": 7.15
+        },
+        {
+          "val_target_esc": 0.6,
+          "tau_c": 0.3472646190971136,
+          "test_esc_frac": 0.572,
+          "test_f1": 80.0,
+          "test_latency_s": 7.82
+        },
+        {
+          "val_target_esc": 0.625,
+          "tau_c": 0.3488576391432434,
+          "test_esc_frac": 0.581,
+          "test_f1": 80.0,
+          "test_latency_s": 7.94
+        },
+        {
+          "val_target_esc": 0.65,
+          "tau_c": 0.3501410351321101,
+          "test_esc_frac": 0.611,
+          "test_f1": 80.0,
+          "test_latency_s": 8.34
+        },
+        {
+          "val_target_esc": 0.675,
+          "tau_c": 0.3517406329233199,
+          "test_esc_frac": 0.648,
+          "test_f1": 80.0,
+          "test_latency_s": 8.82
+        },
+        {
+          "val_target_esc": 0.7,
+          "tau_c": 0.3530476220846176,
+          "test_esc_frac": 0.666,
+          "test_f1": 79.75,
+          "test_latency_s": 9.06
+        },
+        {
+          "val_target_esc": 0.725,
+          "tau_c": 0.3882754218578339,
+          "test_esc_frac": 0.696,
+          "test_f1": 80.37,
+          "test_latency_s": 9.46
+        },
+        {
+          "val_target_esc": 0.75,
+          "tau_c": 0.456245858669281,
+          "test_esc_frac": 0.72,
+          "test_f1": 82.24,
+          "test_latency_s": 9.77
+        },
+        {
+          "val_target_esc": 0.775,
+          "tau_c": 0.49969276309013366,
+          "test_esc_frac": 0.756,
+          "test_f1": 82.5,
+          "test_latency_s": 10.25
+        },
+        {
+          "val_target_esc": 0.8,
+          "tau_c": 0.5404706668853761,
+          "test_esc_frac": 0.78,
+          "test_f1": 81.88,
+          "test_latency_s": 10.57
+        },
+        {
+          "val_target_esc": 0.825,
+          "tau_c": 0.5857343924045563,
+          "test_esc_frac": 0.816,
+          "test_f1": 81.5,
+          "test_latency_s": 11.05
+        },
+        {
+          "val_target_esc": 0.85,
+          "tau_c": 0.6012893152236939,
+          "test_esc_frac": 0.84,
+          "test_f1": 81.5,
+          "test_latency_s": 11.36
+        },
+        {
+          "val_target_esc": 0.875,
+          "tau_c": 0.6115378630161286,
+          "test_esc_frac": 0.858,
+          "test_f1": 81.5,
+          "test_latency_s": 11.6
+        },
+        {
+          "val_target_esc": 0.9,
+          "tau_c": 0.6225394082069396,
+          "test_esc_frac": 0.889,
+          "test_f1": 81.5,
+          "test_latency_s": 12.0
+        },
+        {
+          "val_target_esc": 0.925,
+          "tau_c": 0.629672659635544,
+          "test_esc_frac": 0.913,
+          "test_f1": 81.76,
+          "test_latency_s": 12.32
+        },
+        {
+          "val_target_esc": 0.95,
+          "tau_c": 0.6359479141235351,
+          "test_esc_frac": 0.943,
+          "test_f1": 81.76,
+          "test_latency_s": 12.72
+        },
+        {
+          "val_target_esc": 0.975,
+          "tau_c": 0.6414752197265625,
+          "test_esc_frac": 0.973,
+          "test_f1": 81.76,
+          "test_latency_s": 13.11
+        },
+        {
+          "val_target_esc": 1.0,
+          "tau_c": 0.644381422996521,
+          "test_esc_frac": 0.997,
+          "test_f1": 81.13,
+          "test_latency_s": 13.43
+        }
+      ],
+      "oracle": [
+        {
+          "f": 0.0,
+          "f1": 70.3448275862069,
+          "latency_s": 0.2670424527208995
+        },
+        {
+          "f": 0.05,
+          "f1": 76.0,
+          "latency_s": 0.927339908030961
+        },
+        {
+          "f": 0.1,
+          "f1": 77.88778877887789,
+          "latency_s": 1.5876373633410223
+        },
+        {
+          "f": 0.15000000000000002,
+          "f1": 79.73856209150327,
+          "latency_s": 2.247934818651084
+        },
+        {
+          "f": 0.2,
+          "f1": 79.09967845659163,
+          "latency_s": 2.9082322739611453
+        },
+        {
+          "f": 0.25,
+          "f1": 79.87220447284345,
+          "latency_s": 3.5685297292712064
+        },
+        {
+          "f": 0.30000000000000004,
+          "f1": 80.0,
+          "latency_s": 4.228827184581268
+        },
+        {
+          "f": 0.35000000000000003,
+          "f1": 80.37974683544304,
+          "latency_s": 4.88912463989133
+        },
+        {
+          "f": 0.4,
+          "f1": 80.7570977917981,
+          "latency_s": 5.5494220952013915
+        },
+        {
+          "f": 0.45,
+          "f1": 80.7570977917981,
+          "latency_s": 6.209719550511452
+        },
+        {
+          "f": 0.5,
+          "f1": 80.25078369905955,
+          "latency_s": 6.870017005821514
+        },
+        {
+          "f": 0.55,
+          "f1": 80.0,
+          "latency_s": 7.530314461131575
+        },
+        {
+          "f": 0.6000000000000001,
+          "f1": 80.0,
+          "latency_s": 8.190611916441638
+        },
+        {
+          "f": 0.65,
+          "f1": 80.0,
+          "latency_s": 8.850909371751698
+        },
+        {
+          "f": 0.7000000000000001,
+          "f1": 80.37383177570094,
+          "latency_s": 9.51120682706176
+        },
+        {
+          "f": 0.75,
+          "f1": 82.5,
+          "latency_s": 10.171504282371819
+        },
+        {
+          "f": 0.8,
+          "f1": 81.25,
+          "latency_s": 10.831801737681882
+        },
+        {
+          "f": 0.8500000000000001,
+          "f1": 81.50470219435736,
+          "latency_s": 11.492099192991944
+        },
+        {
+          "f": 0.9,
+          "f1": 81.76100628930818,
+          "latency_s": 12.152396648302004
+        },
+        {
+          "f": 0.9500000000000001,
+          "f1": 81.76100628930818,
+          "latency_s": 12.812694103612067
+        },
+        {
+          "f": 1.0,
+          "f1": 80.50314465408806,
+          "latency_s": 13.472991558922127
+        }
+      ]
+    },
+    "llama3.2-3b": {
+      "tau_atp": 0.37,
+      "sft_src": "canonical-harness",
+      "n": 332,
+      "atp_only_f1": 71.78,
+      "sft_only_f1": 81.65,
+      "M_cache_s": 0.14261554976334792,
+      "N_sft_s": 10.740596568962783,
+      "deploy_points": [
+        {
+          "val_target_esc": 0.3,
+          "tau_c": 0.2656655955314637,
+          "test_esc_frac": 0.298,
+          "test_f1": 78.46,
+          "test_latency_s": 3.39
+        }
+      ],
+      "deploy_curve": [
+        {
+          "val_target_esc": 0.0,
+          "tau_c": 0.0016932237148284957,
+          "test_esc_frac": 0.0,
+          "test_f1": 71.78,
+          "test_latency_s": 0.14
+        },
+        {
+          "val_target_esc": 0.025,
+          "tau_c": 0.041448227763175964,
+          "test_esc_frac": 0.048,
+          "test_f1": 72.6,
+          "test_latency_s": 0.67
+        },
+        {
+          "val_target_esc": 0.05,
+          "tau_c": 0.06749816036224365,
+          "test_esc_frac": 0.063,
+          "test_f1": 73.72,
+          "test_latency_s": 0.83
+        },
+        {
+          "val_target_esc": 0.075,
+          "tau_c": 0.08550773978233338,
+          "test_esc_frac": 0.081,
+          "test_f1": 73.97,
+          "test_latency_s": 1.03
+        },
+        {
+          "val_target_esc": 0.1,
+          "tau_c": 0.12288027989864352,
+          "test_esc_frac": 0.114,
+          "test_f1": 76.09,
+          "test_latency_s": 1.39
+        },
+        {
+          "val_target_esc": 0.125,
+          "tau_c": 0.15020137280225754,
+          "test_esc_frac": 0.142,
+          "test_f1": 77.33,
+          "test_latency_s": 1.68
+        },
+        {
+          "val_target_esc": 0.15,
+          "tau_c": 0.16692393541336062,
+          "test_esc_frac": 0.157,
+          "test_f1": 77.48,
+          "test_latency_s": 1.85
+        },
+        {
+          "val_target_esc": 0.175,
+          "tau_c": 0.1834024109840393,
+          "test_esc_frac": 0.175,
+          "test_f1": 77.63,
+          "test_latency_s": 2.04
+        },
+        {
+          "val_target_esc": 0.2,
+          "tau_c": 0.2034648907184601,
+          "test_esc_frac": 0.193,
+          "test_f1": 77.63,
+          "test_latency_s": 2.24
+        },
+        {
+          "val_target_esc": 0.225,
+          "tau_c": 0.21725690174102782,
+          "test_esc_frac": 0.211,
+          "test_f1": 77.63,
+          "test_latency_s": 2.44
+        },
+        {
+          "val_target_esc": 0.25,
+          "tau_c": 0.2380218756198883,
+          "test_esc_frac": 0.241,
+          "test_f1": 78.18,
+          "test_latency_s": 2.77
+        },
+        {
+          "val_target_esc": 0.275,
+          "tau_c": 0.25160112723708156,
+          "test_esc_frac": 0.265,
+          "test_f1": 78.32,
+          "test_latency_s": 3.03
+        },
+        {
+          "val_target_esc": 0.3,
+          "tau_c": 0.2656655955314637,
+          "test_esc_frac": 0.298,
+          "test_f1": 78.46,
+          "test_latency_s": 3.39
+        },
+        {
+          "val_target_esc": 0.325,
+          "tau_c": 0.27272379463911056,
+          "test_esc_frac": 0.316,
+          "test_f1": 78.85,
+          "test_latency_s": 3.58
+        },
+        {
+          "val_target_esc": 0.35,
+          "tau_c": 0.2773695346713066,
+          "test_esc_frac": 0.34,
+          "test_f1": 78.85,
+          "test_latency_s": 3.85
+        },
+        {
+          "val_target_esc": 0.375,
+          "tau_c": 0.28943489387631416,
+          "test_esc_frac": 0.364,
+          "test_f1": 79.23,
+          "test_latency_s": 4.11
+        },
+        {
+          "val_target_esc": 0.4,
+          "tau_c": 0.29555599361658097,
+          "test_esc_frac": 0.389,
+          "test_f1": 80.0,
+          "test_latency_s": 4.37
+        },
+        {
+          "val_target_esc": 0.425,
+          "tau_c": 0.30172591030597684,
+          "test_esc_frac": 0.407,
+          "test_f1": 80.0,
+          "test_latency_s": 4.57
+        },
+        {
+          "val_target_esc": 0.45,
+          "tau_c": 0.3122214560210705,
+          "test_esc_frac": 0.452,
+          "test_f1": 80.0,
+          "test_latency_s": 5.06
+        },
+        {
+          "val_target_esc": 0.475,
+          "tau_c": 0.3169149064272642,
+          "test_esc_frac": 0.476,
+          "test_f1": 79.75,
+          "test_latency_s": 5.32
+        },
+        {
+          "val_target_esc": 0.5,
+          "tau_c": 0.3272097212076187,
+          "test_esc_frac": 0.5,
+          "test_f1": 80.13,
+          "test_latency_s": 5.58
+        },
+        {
+          "val_target_esc": 0.525,
+          "tau_c": 0.33176771335303784,
+          "test_esc_frac": 0.521,
+          "test_f1": 80.13,
+          "test_latency_s": 5.81
+        },
+        {
+          "val_target_esc": 0.55,
+          "tau_c": 0.3362493787705898,
+          "test_esc_frac": 0.551,
+          "test_f1": 80.13,
+          "test_latency_s": 6.14
+        },
+        {
+          "val_target_esc": 0.575,
+          "tau_c": 0.3419477429986,
+          "test_esc_frac": 0.596,
+          "test_f1": 80.5,
+          "test_latency_s": 6.63
+        },
+        {
+          "val_target_esc": 0.6,
+          "tau_c": 0.34545365840196607,
+          "test_esc_frac": 0.617,
+          "test_f1": 80.5,
+          "test_latency_s": 6.86
+        },
+        {
+          "val_target_esc": 0.625,
+          "tau_c": 0.35152337968349456,
+          "test_esc_frac": 0.642,
+          "test_f1": 80.5,
+          "test_latency_s": 7.12
+        },
+        {
+          "val_target_esc": 0.65,
+          "tau_c": 0.35541933558881283,
+          "test_esc_frac": 0.669,
+          "test_f1": 80.5,
+          "test_latency_s": 7.42
+        },
+        {
+          "val_target_esc": 0.675,
+          "tau_c": 0.35918088097125295,
+          "test_esc_frac": 0.696,
+          "test_f1": 79.87,
+          "test_latency_s": 7.71
+        },
+        {
+          "val_target_esc": 0.7,
+          "tau_c": 0.36475666051730515,
+          "test_esc_frac": 0.732,
+          "test_f1": 79.87,
+          "test_latency_s": 8.11
+        },
+        {
+          "val_target_esc": 0.725,
+          "tau_c": 0.4109919834136964,
+          "test_esc_frac": 0.747,
+          "test_f1": 79.75,
+          "test_latency_s": 8.27
+        },
+        {
+          "val_target_esc": 0.75,
+          "tau_c": 0.48129213333129883,
+          "test_esc_frac": 0.765,
+          "test_f1": 79.75,
+          "test_latency_s": 8.47
+        },
+        {
+          "val_target_esc": 0.775,
+          "tau_c": 0.525121443271637,
+          "test_esc_frac": 0.786,
+          "test_f1": 79.75,
+          "test_latency_s": 8.7
+        },
+        {
+          "val_target_esc": 0.8,
+          "tau_c": 0.5479733753204346,
+          "test_esc_frac": 0.81,
+          "test_f1": 79.75,
+          "test_latency_s": 8.96
+        },
+        {
+          "val_target_esc": 0.825,
+          "tau_c": 0.5650934267044069,
+          "test_esc_frac": 0.84,
+          "test_f1": 80.38,
+          "test_latency_s": 9.29
+        },
+        {
+          "val_target_esc": 0.85,
+          "tau_c": 0.5900213408470154,
+          "test_esc_frac": 0.855,
+          "test_f1": 80.38,
+          "test_latency_s": 9.45
+        },
+        {
+          "val_target_esc": 0.875,
+          "tau_c": 0.5995740938186646,
+          "test_esc_frac": 0.87,
+          "test_f1": 81.01,
+          "test_latency_s": 9.62
+        },
+        {
+          "val_target_esc": 0.9,
+          "tau_c": 0.6121056127548218,
+          "test_esc_frac": 0.913,
+          "test_f1": 81.65,
+          "test_latency_s": 10.08
+        },
+        {
+          "val_target_esc": 0.925,
+          "tau_c": 0.6166444349288941,
+          "test_esc_frac": 0.919,
+          "test_f1": 81.65,
+          "test_latency_s": 10.14
+        },
+        {
+          "val_target_esc": 0.95,
+          "tau_c": 0.6232928562164307,
+          "test_esc_frac": 0.949,
+          "test_f1": 81.65,
+          "test_latency_s": 10.47
+        },
+        {
+          "val_target_esc": 0.975,
+          "tau_c": 0.6269330251216888,
+          "test_esc_frac": 0.967,
+          "test_f1": 81.65,
+          "test_latency_s": 10.67
+        },
+        {
+          "val_target_esc": 1.0,
+          "tau_c": 0.6298910427093506,
+          "test_esc_frac": 1.0,
+          "test_f1": 81.65,
+          "test_latency_s": 11.03
+        }
+      ],
+      "oracle": [
+        {
+          "f": 0.0,
+          "f1": 71.77700348432057,
+          "latency_s": 0.14261554976334792
+        },
+        {
+          "f": 0.05,
+          "f1": 72.60273972602741,
+          "latency_s": 0.6867761556996544
+        },
+        {
+          "f": 0.1,
+          "f1": 75.51020408163266,
+          "latency_s": 1.230936761635961
+        },
+        {
+          "f": 0.15000000000000002,
+          "f1": 77.48344370860927,
+          "latency_s": 1.7750973675722679
+        },
+        {
+          "f": 0.2,
+          "f1": 77.88778877887789,
+          "latency_s": 2.319257973508574
+        },
+        {
+          "f": 0.25,
+          "f1": 78.57142857142857,
+          "latency_s": 2.8634185794448808
+        },
+        {
+          "f": 0.30000000000000004,
+          "f1": 78.45659163987139,
+          "latency_s": 3.407579185381188
+        },
+        {
+          "f": 0.35000000000000003,
+          "f1": 79.23322683706071,
+          "latency_s": 3.951739791317494
+        },
+        {
+          "f": 0.4,
+          "f1": 80.0,
+          "latency_s": 4.4959003972538
+        },
+        {
+          "f": 0.45,
+          "f1": 80.0,
+          "latency_s": 5.040061003190107
+        },
+        {
+          "f": 0.5,
+          "f1": 80.12618296529968,
+          "latency_s": 5.584221609126414
+        },
+        {
+          "f": 0.55,
+          "f1": 80.12618296529968,
+          "latency_s": 6.128382215062721
+        },
+        {
+          "f": 0.6000000000000001,
+          "f1": 80.50314465408806,
+          "latency_s": 6.672542820999028
+        },
+        {
+          "f": 0.65,
+          "f1": 80.50314465408806,
+          "latency_s": 7.216703426935333
+        },
+        {
+          "f": 0.7000000000000001,
+          "f1": 79.87421383647799,
+          "latency_s": 7.76086403287164
+        },
+        {
+          "f": 0.75,
+          "f1": 79.74683544303797,
+          "latency_s": 8.305024638807947
+        },
+        {
+          "f": 0.8,
+          "f1": 79.74683544303797,
+          "latency_s": 8.849185244744254
+        },
+        {
+          "f": 0.8500000000000001,
+          "f1": 80.37974683544304,
+          "latency_s": 9.39334585068056
+        },
+        {
+          "f": 0.9,
+          "f1": 81.64556962025317,
+          "latency_s": 9.937506456616868
+        },
+        {
+          "f": 0.9500000000000001,
+          "f1": 81.64556962025317,
+          "latency_s": 10.481667062553175
+        },
+        {
+          "f": 1.0,
+          "f1": 81.64556962025317,
+          "latency_s": 11.02582766848948
+        }
+      ]
+    }
+  }
+}

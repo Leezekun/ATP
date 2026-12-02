@@ -1,0 +1,60 @@
+{
+  "meta": {
+    "backbone": "qwen3-8b",
+    "layer": "L20=hs[21]",
+    "raw_upper_bound": 70.74,
+    "note": "PCA/ICA components supervised-ranked (|point-biserial corr| with failure label) on train2; ICA on PCA-128; K=1000 PCA omitted (>ranked-component budget).",
+    "sec": null,
+    "sae_full_logreg": 71.13,
+    "note_lr": "sae_topk_lr/sae_randomk_lr/pca_topk/ica_topk all use the SAME bare-linear (logreg) head; sae_topk is the published LinearBackbone strict sweep."
+  },
+  "sae_topk": {
+    "50": 53.94,
+    "200": 65.88,
+    "1000": 67.2,
+    "4000": 66.99,
+    "16000": 66.32,
+    "32000": 66.07
+  },
+  "sae_randomk_1000": 2.72,
+  "pca_topk": {
+    "2": 19.88,
+    "5": 25.17,
+    "10": 26.79,
+    "20": 30.94,
+    "50": 49.84,
+    "100": 55.52,
+    "200": 60.12,
+    "500": 62.82
+  },
+  "ica_topk": {
+    "2": 7.73,
+    "5": 3.3,
+    "10": 44.92,
+    "20": 46.79,
+    "50": 54.67,
+    "100": 62.05
+  },
+  "sae_topk_lr": {
+    "2": 0.0,
+    "5": 26.36,
+    "10": 9.04,
+    "20": 27.86,
+    "50": 35.09,
+    "100": 35.83,
+    "200": 43.48,
+    "500": 51.88,
+    "1000": 57.14
+  },
+  "sae_randomk_lr": {
+    "2": 0.0,
+    "5": 3.64,
+    "10": 3.53,
+    "20": 1.11,
+    "50": 8.1,
+    "100": 2.27,
+    "200": 0.0,
+    "500": 28.72,
+    "1000": 49.79
+  }
+}

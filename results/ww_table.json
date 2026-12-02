@@ -1,0 +1,106 @@
+{
+  "n_eval": 166,
+  "floor_uniform_random": 10.3,
+  "cells": {
+    "gpt-5.4": {
+      "exact_loc": 39.8,
+      "det_recall": 80.1,
+      "n": 166
+    },
+    "deepseek-v4-pro": {
+      "exact_loc": 35.2,
+      "det_recall": 80.0,
+      "n": 165
+    },
+    "llama3.2-3b/Base": {
+      "exact_loc": 6.0,
+      "det_recall": 30.1,
+      "n": 166
+    },
+    "llama3.2-3b/SFT": {
+      "exact_loc": 5.4,
+      "det_recall": 22.3,
+      "n": 166
+    },
+    "llama3.2-3b/ATP-firstB": {
+      "exact_loc": [
+        0.8,
+        0.75
+      ],
+      "det_recall": [
+        6.83,
+        1.5
+      ]
+    },
+    "llama3.2-3b/ATP-argmax": {
+      "exact_loc": [
+        15.06,
+        1.77
+      ],
+      "det_recall": [
+        100.0,
+        0.0
+      ]
+    },
+    "qwen2.5-7b/Base": {
+      "exact_loc": 4.8,
+      "det_recall": 21.7,
+      "n": 166
+    },
+    "qwen2.5-7b/SFT": {
+      "exact_loc": 21.1,
+      "det_recall": 78.3,
+      "n": 166
+    },
+    "qwen2.5-7b/ATP-firstB": {
+      "exact_loc": [
+        0.0,
+        0.0
+      ],
+      "det_recall": [
+        2.81,
+        1.58
+      ]
+    },
+    "qwen2.5-7b/ATP-argmax": {
+      "exact_loc": [
+        13.45,
+        0.29
+      ],
+      "det_recall": [
+        100.0,
+        0.0
+      ]
+    },
+    "qwen3-8b/Base": {
+      "exact_loc": 16.3,
+      "det_recall": 58.4,
+      "n": 166
+    },
+    "qwen3-8b/SFT": {
+      "exact_loc": 21.7,
+      "det_recall": 61.4,
+      "n": 166
+    },
+    "qwen3-8b/ATP-firstB": {
+      "exact_loc": [
+        2.01,
+        0.57
+      ],
+      "det_recall": [
+        5.82,
+        0.28
+      ]
+    },
+    "qwen3-8b/ATP-argmax": {
+      "exact_loc": [
+        16.87,
+        2.14
+      ],
+      "det_recall": [
+        100.0,
+        0.0
+      ]
+    }
+  }
+}

@@ -1,0 +1,4 @@
+[apbsft12288_qwen25-7b] on matched-294: n=294/294  StepAcc=71.57  StepExact=41.50  FirstErrAcc=56.12  missing=1
+{"label": "apbsft12288_qwen25-7b", "n": 294, "step_acc": 71.57, "step_exact": 41.5, "first_err_acc": 56.12, "missing": 1}
+[apbsft12288_qwen3-8b] on matched-294: n=294/294  StepAcc=69.42  StepExact=38.44  FirstErrAcc=54.76  missing=3
+{"label": "apbsft12288_qwen3-8b", "n": 294, "step_acc": 69.42, "step_exact": 38.44, "first_err_acc": 54.76, "missing": 3}
