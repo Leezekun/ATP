@@ -13,6 +13,11 @@ frontier auditors (including GPT-5.4 and DeepSeek-V4-Pro) on both online causal-
 (AgentForesight) and post-hoc dense step labeling (AgentProcessBench), at roughly 90x less
 adaptation compute and 31-47x lower end-to-end latency than same-backbone per-prefix SFT.
 
+<p align="center">
+  <img src="assets/fig1_cost_frontier.png" width="520" alt="ATP on the AgentForesight online auditing frontier: Exact-F1 against training compute and inference latency">
+</p>
+<p align="center"><em>ATP lies on the low-cost side of the AgentForesight online auditing frontier (Figure 1 of the paper). Relative to same-backbone SFT, ATP uses about 90x less training compute and 31-47x lower inference latency (48-61x with first-alarm stopping).</em></p>
+
 This repository contains the code for the main experiments of the paper: the ATP probe, the
 same-backbone and frontier baselines, the cost and latency measurements, the Who&When
 cross-framework check, and the sparse-autoencoder analysis, together with the official scorers and
