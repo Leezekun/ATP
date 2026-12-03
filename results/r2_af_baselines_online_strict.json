@@ -139,23 +139,23 @@
   "sfttraj_online_qwen3-8b_af": {
    "n_seeds": 1,
    "n": 332,
-   "exact_f1_mean": 21.25,
+   "exact_f1_mean": 4.58,
    "exact_f1_std": 0.0,
-   "precision": 16.09,
-   "recall": 31.29,
-   "far": 91.72,
-   "ass": 3.14,
-   "step_acc": 19.58,
-   "source": "results/phase2/sfttraj_qwen3-8b_online (AF-harness online, recipe-matched to SFT-traj)",
+   "precision": 3.47,
+   "recall": 6.75,
+   "far": 91.12,
+   "ass": 4.64,
+   "step_acc": 7.83,
+   "source": "results/phase2/sfttrajthink_qwen3-8b_online (AF-harness online, Qwen3 thinking mode enabled; recipe-matched to SFT-traj)",
    "per_seed": {
     "single": {
      "n": 332,
-     "exact_f1": 21.25,
-     "precision": 16.09,
-     "recall": 31.29,
-     "far": 91.72,
-     "ass": 3.14,
-     "step_acc": 19.58
+     "exact_f1": 4.58,
+     "precision": 3.47,
+     "recall": 6.75,
+     "far": 91.12,
+     "ass": 4.64,
+     "step_acc": 7.83
     }
    }
   },

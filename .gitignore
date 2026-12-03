@@ -6,6 +6,7 @@ external/
 models/
 logs/
 latex/
+latex.zip
 results/sft/
 results/sft_prefix/
 
